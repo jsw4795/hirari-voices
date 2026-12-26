@@ -1,0 +1,28 @@
+{
+ "packs": [
+  {
+   "id": "jlpt-n5",
+   "title": "JLPT N5 단어",
+   "detail": "회화 단어에 없는 207개",
+   "file": "jlpt-n5.pack",
+   "bytes": 703931,
+   "sha256": "6f25bca4d3e98c285525925346c07e4ac48ceef641a8f2ab7c58a16df264f192",
+   "decks": [
+    "jlpt-n5"
+   ],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
+   "id": "jlpt-n4",
+   "title": "JLPT N4 단어",
+   "detail": "회화 단어에 없는 297개",
+   "file": "jlpt-n4.pack",
+   "bytes": 1065017,
+   "sha256": "f45850bcf85fcae0802b17a5ce0d786b37bf1028ffdc47bbae38ba6829e2c5b8",
+   "decks": [
+    "jlpt-n4"
+   ],
+   "credit": "VOICEVOX:四国めたん"
+  }
+ ]
+}
