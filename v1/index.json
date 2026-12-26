@@ -1,6 +1,16 @@
 {
  "packs": [
   {
+   "id": "sentences",
+   "title": "회화 문장",
+   "detail": "회화 문장과 듣는 말 1,433개",
+   "file": "sentences.pack",
+   "bytes": 13730785,
+   "sha256": "4bcbc46d417b7ce947b2764bf86296af51058c26a9a3457cf886f080728b3ea4",
+   "decks": [],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
    "id": "jlpt-n5",
    "title": "JLPT N5 단어",
    "detail": "회화 단어에 없는 207개",
