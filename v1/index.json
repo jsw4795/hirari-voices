@@ -91,6 +91,16 @@
    "credit": "VOICEVOX:四国めたん"
   },
   {
+   "id": "examples-n3",
+   "title": "JLPT N3 예문",
+   "detail": "단어 예문 4,208개",
+   "file": "examples-n3.pack",
+   "bytes": 46027601,
+   "sha256": "6798b56deeb38a69e4cd8bbbf9553d1c269003edd31e56a92bfbdb7599dcd15d",
+   "decks": [],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
    "id": "examples-n2",
    "title": "JLPT N2 예문",
    "detail": "단어 예문 3,460개",
