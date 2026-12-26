@@ -91,6 +91,16 @@
    "credit": "VOICEVOX:四国めたん"
   },
   {
+   "id": "examples-n2",
+   "title": "JLPT N2 예문",
+   "detail": "단어 예문 3,460개",
+   "file": "examples-n2.pack",
+   "bytes": 36579245,
+   "sha256": "3f90789862fcea2d38db991088691fdc55604a6e64627e2cc0cf138dd52e7c0b",
+   "decks": [],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
    "id": "grammar",
    "title": "문형 예문",
    "detail": "JLPT 문형의 예문 446개",
