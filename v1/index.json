@@ -69,6 +69,38 @@
     "jlpt-n1"
    ],
    "credit": "VOICEVOX:四国めたん"
+  },
+  {
+   "id": "examples-n5",
+   "title": "JLPT N5 예문",
+   "detail": "단어 예문 1,409개",
+   "file": "examples-n5.pack",
+   "bytes": 12201519,
+   "sha256": "78464a89cbbc57887ad7949d8439d83a02f8d106d9658cd93ac5c9fc7e4d07d8",
+   "decks": [],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
+   "id": "examples-n4",
+   "title": "JLPT N4 예문",
+   "detail": "단어 예문 1,318개",
+   "file": "examples-n4.pack",
+   "bytes": 13040971,
+   "sha256": "4587b45916bca2675f66c36ecb74f00b7797bb7c4bf8ba7932972fb9ce0bb22d",
+   "decks": [],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
+   "id": "grammar",
+   "title": "문형 예문",
+   "detail": "JLPT 문형의 예문 446개",
+   "file": "grammar.pack",
+   "bytes": 5046472,
+   "sha256": "fa4f432e20e4f3b92f3b84f6b1dc4a94cadcde6c8e250e5fe7150fae9840dbab",
+   "decks": [
+    "jlpt-grammar"
+   ],
+   "credit": "VOICEVOX:四国めたん"
   }
  ]
 }
