@@ -111,6 +111,16 @@
    "credit": "VOICEVOX:四国めたん"
   },
   {
+   "id": "examples-n1",
+   "title": "JLPT N1 예문",
+   "detail": "단어 예문 5,358개",
+   "file": "examples-n1.pack",
+   "bytes": 56512064,
+   "sha256": "61cdc1ac065806e621c8d2ee32428fa566efc4de9e79a7597378b857deb04277",
+   "decks": [],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
    "id": "grammar",
    "title": "문형 예문",
    "detail": "JLPT 문형의 예문 446개",
@@ -119,6 +129,18 @@
    "sha256": "fa4f432e20e4f3b92f3b84f6b1dc4a94cadcde6c8e250e5fe7150fae9840dbab",
    "decks": [
     "jlpt-grammar"
+   ],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
+   "id": "library",
+   "title": "숫자·한자·읽을거리",
+   "detail": "세는 말과 한자 단어 등 2,070개",
+   "file": "library.pack",
+   "bytes": 8459755,
+   "sha256": "14261392dd3da50c36ee1d919c1b16843d5c96fda17df9f310aade41447ce84a",
+   "decks": [
+    "kanji"
    ],
    "credit": "VOICEVOX:四国めたん"
   }
