@@ -123,10 +123,10 @@
   {
    "id": "grammar",
    "title": "문형 예문",
-   "detail": "JLPT 문형의 예문 446개",
+   "detail": "JLPT 문형의 예문 504개",
    "file": "grammar.pack",
-   "bytes": 5046472,
-   "sha256": "fa4f432e20e4f3b92f3b84f6b1dc4a94cadcde6c8e250e5fe7150fae9840dbab",
+   "bytes": 5584044,
+   "sha256": "2f572fe48600fd27cfcd8689a98af44e479aff16de197d67464678e6dd746cb2",
    "decks": [
     "jlpt-grammar"
    ],
@@ -135,20 +135,20 @@
   {
    "id": "conjugation",
    "title": "활용표",
-   "detail": "동사와 형용사의 활용 15,502개",
+   "detail": "동사와 형용사의 활용 16,784개",
    "file": "conjugation.pack",
-   "bytes": 71239249,
-   "sha256": "d24af271b5b57c2f8fb40c7ff5b2a3549a8d9d1953c6d551aa1a04b7ffa62ea0",
+   "bytes": 68034857,
+   "sha256": "08781d2ab4b0b513b651f80648b04f988a80ff2f3d28f521db398569452e503f",
    "decks": [],
    "credit": "VOICEVOX:四国めたん"
   },
   {
    "id": "library",
    "title": "숫자·한자·읽을거리",
-   "detail": "세는 말과 한자 단어 등 2,070개",
+   "detail": "세는 말과 한자 단어 등 2,159개",
    "file": "library.pack",
-   "bytes": 8459755,
-   "sha256": "14261392dd3da50c36ee1d919c1b16843d5c96fda17df9f310aade41447ce84a",
+   "bytes": 8729898,
+   "sha256": "2b9d4ee0dac04c179be8b433fbe5d3be5342e81d771c82537543b162b67844f9",
    "decks": [
     "kanji"
    ],
