@@ -133,6 +133,16 @@
    "credit": "VOICEVOX:四国めたん"
   },
   {
+   "id": "conjugation",
+   "title": "활용표",
+   "detail": "동사와 형용사의 활용 15,502개",
+   "file": "conjugation.pack",
+   "bytes": 71239249,
+   "sha256": "d24af271b5b57c2f8fb40c7ff5b2a3549a8d9d1953c6d551aa1a04b7ffa62ea0",
+   "decks": [],
+   "credit": "VOICEVOX:四国めたん"
+  },
+  {
    "id": "library",
    "title": "숫자·한자·읽을거리",
    "detail": "세는 말과 한자 단어 등 2,070개",

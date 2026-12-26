@@ -1,6 +1,6 @@
 # hirari-voices
 
-일본어 학습 앱 히라리에서 내려받는 단어 음성입니다.
+일본어 학습 앱 히라리에서 내려받는 단어·문장·활용형 음성입니다.
 
 - `v1/index.json`: 받을 수 있는 묶음의 목록 (이름, 크기, SHA-256)
 - `v1/*.pack`: 음성 묶음
@@ -15,6 +15,6 @@
 
 음성은 [VOICEVOX](https://voicevox.hiroshiba.jp/)로 만들었습니다.
 
-- **VOICEVOX:四国めたん** (단어)
+- **VOICEVOX:四国めたん** (단어·문장·활용형)
 
 이 음성을 쓰려면 위 출처를 밝히고 [VOICEVOX 이용 약관](https://voicevox.hiroshiba.jp/term/)과 [음성 이용 약관](https://zunko.jp/con_ongen_kiyaku.html)을 지켜야 합니다. 다른 사람에게 다시 쓰게 할 때도 같은 조건을 알려야 합니다.
