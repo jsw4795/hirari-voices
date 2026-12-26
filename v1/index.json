@@ -35,6 +35,18 @@
     "jlpt-n3"
    ],
    "credit": "VOICEVOX:四国めたん"
+  },
+  {
+   "id": "jlpt-n2",
+   "title": "JLPT N2 단어",
+   "detail": "회화 단어에 없는 1,597개",
+   "file": "jlpt-n2.pack",
+   "bytes": 5945962,
+   "sha256": "eeaddbdbf916bcf29603b305623a84976a322a7326100314300826cbfc4a6469",
+   "decks": [
+    "jlpt-n2"
+   ],
+   "credit": "VOICEVOX:四国めたん"
   }
  ]
 }
